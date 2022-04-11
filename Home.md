@@ -1,4 +1,4 @@
-Thank you for your interest in my work!!
+Thank you for your interest!! Here, I will briefly describe my analysis in the paper "Contribution of CRISPRable DNA on human complex traits" where we investigated the 21 Cas enriched genomic regions' contribution to human complex traits and diseases.
 
 ## Count PAMs on 22 chromosomes
 
@@ -19,7 +19,7 @@ to get reversing **GG** positions.
 Then, using `make_bed_PAM.R`, we split **GG** positions into 22 files for 22 chromosomes.
 
 ## Cut the genome into 20,000 segments
-We simply think of the 22 chromosomes as one. Then we cut it into 20,000 segments and count the number of PAM sequences in each segment. Next, we get segments that contain the largest number of PAM sequences, save those segments' locations in one `Top10.bed` file for LDSC. 
+We simply think of the 22 chromosomes as one. Then we cut it into 20,000 segments and count the number of PAM sequences in each segment. Next, we get segments that contain the largest number of PAM sequences, and save those segments' locations in one `Top10.bed` file for LDSC. 
 See `PAMs_top10.R`.
 
 
